@@ -24,11 +24,11 @@ export default function Hero() {
         <div className="gd-hero-content"><div className="gd-hero-copy" key={current.id}>
             <div className="gd-hero-eyebrow"><span />{current.category}</div>
             <h1>{current.title}<br /><em>{current.accent}</em></h1>
-            <div className="gd-hero-meta"><span className="gd-meta-label">GADGOR</span><span>{current.detail}</span><i /><span>Faisalabad, Pakistan</span></div>
+            <div className="gd-hero-meta"><span className="gd-meta-label">GADGOR</span><span>{current.detail}</span><i /><span>Salarwala, Faisalabad</span></div>
             <p>{current.description}</p>
-            <div className="gd-hero-actions"><a className="gd-hero-btn gd-hero-btn-gold" href={waLink(`Hello Gadgor Lighting & Decor, I would like to enquire about ${current.action}.`)}>Get a quote <Arrow /></a><a className="gd-hero-btn gd-hero-btn-glass" href="#portfolio">Explore our work</a></div>
+            <div className="gd-hero-actions"><a className="gd-hero-btn gd-hero-btn-gold" href={waLink(`Hello Gadgor Lighting & Decor, I would like to enquire about ${current.action}.`)}>WhatsApp <Arrow /></a><a className="gd-hero-btn gd-hero-btn-glass" href="#portfolio">Explore our work</a></div>
         </div><div className="gd-hero-side" aria-hidden="true"><span>DESIGN</span><i /><span>LIGHT</span><i /><span>CELEBRATE</span></div></div>
-        
+
         <div className="gd-service-rail" ref={railRef} aria-label="Choose a featured service"><div className="gd-service-track" ref={trackRef} style={{ transform: `translateX(${trackOffset}px)` }}>{[...slides, ...slides, ...slides].map((s, i) => { const real = i % total; const selected = i >= total && i < total * 2 && real === active; return <button type="button" key={`${s.id}-${i}`} className={`gd-service-card ${selected ? 'is-active' : ''}`} onClick={() => goTo(real)} aria-label={`Show ${s.category}`} aria-pressed={selected}><img src={s.poster || s.image} alt="" loading={i < total ? 'eager' : 'lazy'} style={{ objectPosition: s.position }} /><span className="gd-card-shade" /><span className="gd-card-index">{String(real + 1).padStart(2, '0')}</span><span className="gd-card-title">{s.category}</span><span className="gd-card-arrow"><Arrow /></span></button> })}</div></div>
     </section>
 }
