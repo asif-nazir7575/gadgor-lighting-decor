@@ -1,0 +1,651 @@
+/* Full viewport cinematic hero with a full-bleed service carousel. */
+.gd-hero {
+    --gh-gold: #e2b85c;
+    --gh-gold-hi: #f7e0a1;
+    position: relative;
+    isolation: isolate;
+    width: 100%;
+    height: 100svh;
+    min-height: 680px;
+    max-height: 1080px;
+    overflow: hidden;
+    background: #090806;
+    color: #f4ede1
+}
+
+.gd-hero-background,
+.gd-hero-scene,
+.gd-hero-overlay,
+.gd-hero-grain {
+    position: absolute;
+    inset: 0
+}
+
+.gd-hero-background {
+    z-index: -3;
+    overflow: hidden;
+    background: #090806
+}
+
+.gd-hero-scene {
+    opacity: 0;
+    transform: scale(1.035);
+    transition: opacity 1s ease, transform 7.2s linear
+}
+
+.gd-hero-scene.is-active {
+    opacity: 1;
+    transform: scale(1.095)
+}
+
+.gd-hero-scene img,
+.gd-hero-scene video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center
+}
+
+.gd-hero-overlay {
+    z-index: -2;
+    background: linear-gradient(90deg, rgba(7, 6, 5, .96), rgba(7, 6, 5, .84) 24%, rgba(7, 6, 5, .48) 52%, rgba(7, 6, 5, .12)), linear-gradient(0deg, rgba(7, 6, 5, .98), rgba(7, 6, 5, .30) 28%, rgba(7, 6, 5, .06) 62%, rgba(7, 6, 5, .56))
+}
+
+.gd-hero-grain {
+    z-index: -1;
+    pointer-events: none;
+    opacity: .11;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.32'/%3E%3C/svg%3E")
+}
+
+.gd-hero-content {
+    position: absolute;
+    z-index: 2;
+    top: clamp(112px, 17vh, 178px);
+    left: 0;
+    right: 0;
+    width: min(1320px, calc(100% - 64px));
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center
+}
+
+.gd-hero-copy {
+    width: min(690px, 62%);
+    animation: gdHeroReveal .8s cubic-bezier(.2, .8, .2, 1) both
+}
+
+.gd-hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--gh-gold-hi);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .26em;
+    text-transform: uppercase
+}
+
+.gd-hero-eyebrow span {
+    width: 34px;
+    height: 1px;
+    background: var(--gh-gold)
+}
+
+.gd-hero-copy h1 {
+    margin: 22px 0 20px;
+    font-family: var(--display, Georgia, serif);
+    font-size: clamp(52px, 7.2vw, 104px);
+    font-weight: 500;
+    line-height: .98;
+    letter-spacing: -.045em;
+    text-wrap: balance
+}
+
+.gd-hero-copy h1 em {
+    color: var(--gh-gold-hi);
+    font-weight: 400;
+    text-shadow: 0 8px 38px rgba(226, 184, 92, .14)
+}
+
+.gd-hero-meta {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px 13px;
+    color: #c9c0b1;
+    font-size: 12px
+}
+
+.gd-meta-label {
+    display: inline-flex;
+    align-items: center;
+    min-height: 22px;
+    padding: 2px 8px;
+    background: var(--gh-gold);
+    color: #171108;
+    border-radius: 3px;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: .08em
+}
+
+.gd-hero-meta i {
+    height: 13px;
+    width: 1px;
+    background: #ffffff55
+}
+
+.gd-hero-copy>p {
+    max-width: 540px;
+    margin-top: 19px;
+    color: #e0d8cb;
+    font-size: 15px;
+    line-height: 1.85
+}
+
+.gd-hero-actions {
+    display: flex;
+    gap: 13px;
+    flex-wrap: wrap;
+    margin-top: 27px
+}
+
+.gd-hero-btn {
+    min-height: 48px;
+    padding: 0 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: transform .25s, background .25s, border-color .25s, box-shadow .25s
+}
+
+.gd-hero-btn:hover {
+    transform: translateY(-3px)
+}
+
+.gd-hero-btn svg,
+.gd-hero-arrows svg,
+.gd-card-arrow svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round
+}
+
+.gd-hero-btn-gold {
+    color: #1b1408;
+    background: linear-gradient(120deg, #f4d78f, #e2b85c 60%, #c18d35);
+    box-shadow: 0 10px 32px -14px rgba(226, 184, 92, .8)
+}
+
+.gd-hero-btn-glass {
+    color: #f4ede1;
+    background: #08070548;
+    border: 1px solid #ffffff70;
+    backdrop-filter: blur(8px)
+}
+
+.gd-hero-btn-glass:hover {
+    border-color: var(--gh-gold);
+    background: #e2b85c1a
+}
+
+.gd-hero-side {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-right: 3%;
+    color: #eee3d0;
+    font-size: 9px;
+    letter-spacing: .24em;
+    writing-mode: vertical-rl
+}
+
+.gd-hero-side i {
+    height: 38px;
+    width: 1px;
+    background: linear-gradient(var(--gh-gold), transparent)
+}
+
+.gd-hero-controls {
+    position: absolute;
+    z-index: 5;
+    left: clamp(22px, 4.2vw, 64px);
+    bottom: clamp(228px, 29vh, 286px);
+    display: flex;
+    align-items: center;
+    gap: 17px
+}
+
+.gd-hero-status {
+    white-space: nowrap;
+    font-family: var(--display, Georgia, serif);
+    font-size: 20px
+}
+
+.gd-current {
+    color: var(--gh-gold-hi)
+}
+
+.gd-total {
+    margin-left: 5px;
+    color: #a89f8f;
+    font-size: 13px
+}
+
+.gd-hero-progress {
+    width: clamp(64px, 9vw, 128px);
+    height: 2px;
+    background: #ffffff42;
+    overflow: hidden
+}
+
+.gd-hero-progress span {
+    display: block;
+    height: 100%;
+    width: 100%;
+    background: var(--gh-gold);
+    transform: scaleX(0);
+    transform-origin: left;
+    animation: gdHeroProgress 7.2s linear forwards
+}
+
+.gd-hero-progress span.is-paused {
+    animation-play-state: paused
+}
+
+.gd-hero-arrows {
+    display: flex;
+    gap: 8px;
+    margin-left: 2px
+}
+
+.gd-hero-arrows button {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid #ffffff66;
+    border-radius: 4px;
+    color: #fff;
+    background: #08070559;
+    transition: .25s
+}
+
+.gd-hero-arrows button:hover {
+    background: var(--gh-gold);
+    border-color: var(--gh-gold);
+    color: #171108
+}
+
+/* Carousel runs edge-to-edge across the full viewport, like the supplied reference. */
+.gd-service-rail {
+    position: absolute;
+    z-index: 4;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: clamp(204px, 25vh, 250px);
+    overflow: hidden;
+    padding: 0 clamp(12px, 2vw, 30px) 22px;
+    display: flex;
+    align-items: flex-end;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 2.5%, #000 97.5%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 2.5%, #000 97.5%, transparent)
+}
+
+.gd-service-track {
+    width: max-content;
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    gap: clamp(9px, 1.2vw, 18px);
+    transition: transform .8s cubic-bezier(.2, .8, .2, 1);
+    will-change: transform
+}
+
+.gd-service-card {
+    position: relative;
+    isolation: isolate;
+    flex: 0 0 clamp(132px, 14vw, 190px);
+    height: clamp(142px, 17vh, 178px);
+    overflow: hidden;
+    padding: 0;
+    text-align: left;
+    border: 1px solid #ffffff38;
+    border-radius: 8px;
+    background: #17130d;
+    opacity: .72;
+    transition: flex-basis .65s cubic-bezier(.2, .8, .2, 1), height .65s cubic-bezier(.2, .8, .2, 1), opacity .35s, border-color .35s, box-shadow .35s
+}
+
+.gd-service-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .8s
+}
+
+.gd-service-card:hover img {
+    transform: scale(1.08)
+}
+
+.gd-service-card.is-active {
+    flex-basis: clamp(190px, 19vw, 260px);
+    height: clamp(180px, 21vh, 220px);
+    opacity: 1;
+    border-color: #f7e0a1e6;
+    box-shadow: 0 16px 48px -18px #e2b85c7a
+}
+
+.gd-card-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, #0005 15%, #0003 42%, #000e 100%);
+    z-index: 1
+}
+
+.gd-card-index {
+    position: absolute;
+    top: 11px;
+    left: 12px;
+    z-index: 2;
+    color: #fff9;
+    font: 12px var(--display, Georgia, serif);
+    letter-spacing: .08em
+}
+
+.gd-card-title {
+    position: absolute;
+    z-index: 2;
+    left: 13px;
+    right: 34px;
+    bottom: 13px;
+    color: #fff;
+    font-size: clamp(9px, .85vw, 11px);
+    font-weight: 800;
+    letter-spacing: .12em;
+    line-height: 1.35
+}
+
+.gd-card-arrow {
+    position: absolute;
+    z-index: 2;
+    right: 11px;
+    bottom: 11px;
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #ffffff75;
+    border-radius: 50%;
+    color: white
+}
+
+.gd-service-card.is-active .gd-card-arrow {
+    background: var(--gh-gold);
+    border-color: var(--gh-gold);
+    color: #171108
+}
+
+.gd-service-card:focus-visible,
+.gd-hero-arrows button:focus-visible {
+    outline: 2px solid var(--gh-gold-hi);
+    outline-offset: 3px
+}
+
+@keyframes gdHeroReveal {
+    from {
+        opacity: 0;
+        transform: translateY(24px)
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0)
+    }
+}
+
+@keyframes gdHeroProgress {
+    to {
+        transform: scaleX(1)
+    }
+}
+
+@media(min-width:1500px) {
+    .gd-hero-content {
+        top: 18vh
+    }
+
+    .gd-service-rail {
+        height: 260px
+    }
+}
+
+@media(max-width:900px) {
+    .gd-hero {
+        min-height: 650px
+    }
+
+    .gd-hero-content {
+        top: clamp(116px, 17vh, 150px);
+        width: calc(100% - 44px)
+    }
+
+    .gd-hero-copy {
+        width: min(680px, 84%)
+    }
+
+    .gd-hero-copy h1 {
+        font-size: clamp(48px, 8.5vw, 78px)
+    }
+
+    .gd-hero-side {
+        display: none
+    }
+
+    .gd-hero-overlay {
+        background: linear-gradient(90deg, #070605eb, #0706058a 70%, #07060538), linear-gradient(0deg, #070605 0%, transparent 48%, #0706056b 100%)
+    }
+
+    .gd-hero-controls {
+        bottom: clamp(206px, 27vh, 245px)
+    }
+
+    .gd-service-rail {
+        height: 210px;
+        padding-bottom: 18px
+    }
+
+    .gd-service-card {
+        flex-basis: 150px;
+        height: 140px
+    }
+
+    .gd-service-card.is-active {
+        flex-basis: 190px;
+        height: 172px
+    }
+}
+
+@media(max-width:560px) {
+    .gd-hero {
+        height: 100svh;
+        min-height: 640px;
+        max-height: none
+    }
+
+    .gd-hero-content {
+        top: 112px;
+        width: calc(100% - 36px)
+    }
+
+    .gd-hero-copy {
+        width: 100%
+    }
+
+    .gd-hero-eyebrow {
+        font-size: 9px;
+        letter-spacing: .2em
+    }
+
+    .gd-hero-copy h1 {
+        font-size: clamp(43px, 11.5vw, 62px);
+        margin: 18px 0 15px
+    }
+
+    .gd-hero-meta {
+        font-size: 10px;
+        gap: 7px 9px
+    }
+
+    .gd-hero-copy>p {
+        font-size: 12px;
+        line-height: 1.65;
+        margin-top: 14px;
+        max-width: 43ch
+    }
+
+    .gd-hero-actions {
+        gap: 9px;
+        margin-top: 20px
+    }
+
+    .gd-hero-btn {
+        min-height: 43px;
+        padding: 0 14px;
+        font-size: 11px
+    }
+
+    .gd-hero-controls {
+        left: 18px;
+        bottom: clamp(177px, 23vh, 206px);
+        gap: 10px
+    }
+
+    .gd-hero-progress {
+        width: 54px
+    }
+
+    .gd-hero-arrows button {
+        width: 33px;
+        height: 33px
+    }
+
+    .gd-service-rail {
+        height: 176px;
+        padding: 0 10px 14px;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent)
+    }
+
+    .gd-service-track {
+        gap: 8px
+    }
+
+    .gd-service-card {
+        flex-basis: 112px;
+        height: 112px;
+        border-radius: 6px
+    }
+
+    .gd-service-card.is-active {
+        flex-basis: 142px;
+        height: 142px
+    }
+
+    .gd-card-title {
+        font-size: 8px;
+        left: 9px;
+        bottom: 9px;
+        right: 28px
+    }
+
+    .gd-card-index {
+        top: 8px;
+        left: 9px;
+        font-size: 10px
+    }
+
+    .gd-card-arrow {
+        width: 21px;
+        height: 21px;
+        right: 8px;
+        bottom: 8px
+    }
+
+    .gd-card-arrow svg {
+        width: 13px;
+        height: 13px
+    }
+}
+
+@media(max-height:740px) and (min-width:561px) {
+    .gd-hero {
+        min-height: 620px
+    }
+
+    .gd-hero-content {
+        top: 112px
+    }
+
+    .gd-hero-copy h1 {
+        font-size: clamp(48px, 6vw, 76px)
+    }
+
+    .gd-hero-copy>p {
+        margin-top: 13px;
+        line-height: 1.65
+    }
+
+    .gd-hero-actions {
+        margin-top: 20px
+    }
+
+    .gd-hero-controls {
+        bottom: 210px
+    }
+
+    .gd-service-rail {
+        height: 194px
+    }
+
+    .gd-service-card {
+        height: 130px
+    }
+
+    .gd-service-card.is-active {
+        height: 180px
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    .gd-hero-scene,
+    .gd-hero-scene img,
+    .gd-service-card,
+    .gd-service-card img {
+        transition: none;
+        animation: none
+    }
+
+    .gd-hero-progress span {
+        animation: none;
+        transform: scaleX(1)
+    }
+}

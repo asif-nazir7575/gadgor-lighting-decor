@@ -1,0 +1,5 @@
+import express from 'express';import cors from 'cors';import helmet from 'helmet';import path from 'path';import {fileURLToPath} from 'url';import inquiryRoutes from './routes/inquiry.routes.js';
+const app=express();const __dirname=path.dirname(fileURLToPath(import.meta.url));app.use(helmet({crossOriginResourcePolicy:{policy:'cross-origin'},contentSecurityPolicy:false}));app.use(cors({origin:process.env.CLIENT_URL?.split(',')||true}));app.use(express.json({limit:'30kb'}));
+app.get('/api/health',(_req,res)=>res.json({ok:true,service:'Gadgor Lighting & Decor API',database:'not-used'}));app.use('/api/inquiries',inquiryRoutes);
+const dist=path.resolve(__dirname,'../../client/dist');app.use(express.static(dist));app.get('*',(req,res,next)=>{if(req.path.startsWith('/api/'))return next();res.sendFile(path.join(dist,'index.html'),err=>err&&next())});
+app.use((err,_req,res,_next)=>{console.error(err);res.status(500).json({message:'Server error. Please try WhatsApp directly.'})});export default app;
