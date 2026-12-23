@@ -49,7 +49,7 @@ const slides = [
     detail: "Professional Sound Solutions",
     description:
       "Quality sound systems for weddings, celebrations and events that make every occasion more memorable.",
-    image: "/images/sound_system.jfif",
+    image: "/images/sound-system.jpg",
     position: "center 28%",
     action: "fairy light decor",
   },
