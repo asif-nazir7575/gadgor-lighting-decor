@@ -31,13 +31,13 @@ const slides = [
   },
   {
     id: "home",
-    title: "A brighter way",
-    accent: "to come home.",
+    title: "Let your home",
+    accent: "shine beautifully.",
     category: "HOME LIGHTING",
     detail: "Indoor and outdoor lighting for your home",
     description:
-      "Thoughtful lighting for facades, living spaces and outdoor areas — designed to bring warmth, character and a welcoming glow.",
-    image: "/images/outdoor-building-lighting.webp",
+      "Elegant indoor and outdoor lighting that brings warmth, beauty and style to your living spaces.",
+    image: "/images/home_lighting.jfif",
     position: "center 46%",
     action: "home lighting",
   },
