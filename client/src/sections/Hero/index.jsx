@@ -67,13 +67,13 @@ const slides = [
   },
   {
     id: "events",
-    title: "Every detail",
-    accent: "sets the mood.",
-    category: "EVENT DECOR",
+    title: "Beauty blooms",
+    accent: "in every detail.",
+    category: "FLORAL DECORATION",
     detail: "Custom decor, floral arrangements and event styling",
     description:
-      "From floral accents to a complete event look, we bring your ideas together with lighting and thoughtful styling.",
-    image: "/images/wedding-light-tunnel.webp",
+      "Beautiful floral arrangements and creative flower decorations that add elegance to every celebration.",
+    image: "/images/floral-decor.jpg",
     position: "center 78%",
     action: "event decoration",
   },
