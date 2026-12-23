@@ -4,6 +4,20 @@ import { waLink } from "../../lib/site";
 
 const slides = [
   {
+    id: "film",
+    title: "See the glow",
+    accent: "come alive.",
+    category: "OUR WORK IN MOTION",
+    detail: "A closer look at our lighting and decor work",
+    description:
+      "Explore the atmosphere, detail and craftsmanship behind the lighting experiences we create for homes and celebrations.",
+    video: "/videos/hero-bg-video.mp4",
+    poster: "/images/outdoor-building-lighting.webp",
+    image: "/images/outdoor-building-lighting.webp",
+    position: "center",
+    action: "our work",
+  },
+  {
     id: "wedding",
     title: "Make your special day",
     accent: "shine.",
@@ -26,20 +40,6 @@ const slides = [
     image: "/images/outdoor-building-lighting.webp",
     position: "center 46%",
     action: "home lighting",
-  },
-  {
-    id: "film",
-    title: "See the glow",
-    accent: "come alive.",
-    category: "OUR WORK IN MOTION",
-    detail: "A closer look at our lighting and decor work",
-    description:
-      "Explore the atmosphere, detail and craftsmanship behind the lighting experiences we create for homes and celebrations.",
-    video: "/videos/hero-bg-video.mp4",
-    poster: "/images/outdoor-building-lighting.webp",
-    image: "/images/outdoor-building-lighting.webp",
-    position: "center",
-    action: "our work",
   },
   {
     id: "fairy",
