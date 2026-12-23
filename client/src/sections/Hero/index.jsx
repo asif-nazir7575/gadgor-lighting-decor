@@ -43,13 +43,13 @@ const slides = [
   },
   {
     id: "fairy",
-    title: "A thousand lights",
-    accent: "one magical night.",
-    category: "FAIRY LIGHTS",
-    detail: "Ceiling canopies, light curtains and ambient decor",
+    title: "Make every moment",
+    accent: "sound amazing.",
+    category: "SOUND SYSTEM",
+    detail: "Professional Sound Solutions",
     description:
-      "Create a magical setting with warm fairy-light canopies, shimmering curtains and carefully planned decorative lighting.",
-    image: "/images/wedding-light-tunnel.webp",
+      "Quality sound systems for weddings, celebrations and events that make every occasion more memorable.",
+    image: "/images/sound_system.jfif",
     position: "center 28%",
     action: "fairy light decor",
   },
@@ -194,7 +194,7 @@ export default function Hero() {
             <a
               className="gd-hero-btn gd-hero-btn-gold"
               href={waLink(
-                `Hello Gadgor Lighting & Decor, I would like to enquire about ${current.action}.`,
+                `Salam Asim Bhai, I would like to enquire about ${current.action}.`,
               )}
             >
               WhatsApp <Arrow />
