@@ -4,10 +4,13 @@ export default function About() {
     <section className="section about-section" id="about">
       <div className="wrap about-grid">
         <div className="about-visual">
-          <img
+          <video
             className="about-main"
             src="/videos/hero-bg-video.mp4"
             alt="Outdoor decorative lighting by Gadgor"
+            autoPlay
+            loop
+            muted
           />
           <img
             className="about-inset"
