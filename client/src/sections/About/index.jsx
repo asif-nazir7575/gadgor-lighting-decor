@@ -14,7 +14,7 @@ export default function About() {
           />
           <img
             className="about-inset"
-            src="/images/wedding-lighting.jfif"
+            src="/images/wedding-home-light.png"
             alt="Wedding fairy light entrance"
           />
           <div className="about-stamp">
