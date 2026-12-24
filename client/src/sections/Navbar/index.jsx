@@ -34,9 +34,9 @@ export default function Navbar() {
         </nav>
 
         <div className="nav-actions">
-          <a className="nav-quote" href={waLink()}>
-            Get a quote <span>↗</span>
-          </a>
+          <a className="nav-quote" href="tel:+923420454364">
+  Call Us <span>↗</span>
+</a>
 
           <button
             className="nav-toggle"
