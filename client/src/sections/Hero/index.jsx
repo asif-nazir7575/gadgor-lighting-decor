@@ -21,25 +21,13 @@ const slides = [
     id: "wedding",
     title: "Make your special day",
     accent: "shine.",
-    category: "WEDDING DECOR",
+    category: "WEDDING HOME LIGHTING",
     detail: "Wedding & Event Decoration",
     description:
       "Beautiful wedding decorations and stunning lighting designed to make your special moments unforgettable.",
-    image: "/images/wedding-light-tunnel.webp",
+    image: "/images/home_lighting.jfif",
     position: "center 52%",
     action: "wedding decor",
-  },
-  {
-    id: "home",
-    title: "Let your home",
-    accent: "shine beautifully.",
-    category: "HOME LIGHTING",
-    detail: "Indoor and outdoor lighting for your home",
-    description:
-      "Elegant indoor and outdoor lighting that brings warmth, beauty and style to your living spaces.",
-    image: "/images/home_lighting.jfif",
-    position: "center 46%",
-    action: "home lighting",
   },
   {
     id: "fairy",
