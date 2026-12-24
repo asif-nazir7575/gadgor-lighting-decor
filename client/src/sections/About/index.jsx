@@ -18,7 +18,7 @@ export default function About() {
             alt="Wedding fairy light entrance"
           />
           <div className="about-stamp">
-            <b>G</b>
+            <b>GADGOR</b>
             <span>LIGHT · STYLE · CELEBRATE</span>
           </div>
         </div>
