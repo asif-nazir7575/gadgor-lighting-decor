@@ -428,6 +428,9 @@
 }
 
 @media(min-width:1500px) {
+    .gd-hero {
+        min-height: 800px
+    }
     .gd-hero-content {
         top: 18vh
     }
