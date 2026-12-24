@@ -485,11 +485,10 @@
 
 @media(max-width:560px) {
     .gd-hero {
-        height: 100svh;
+        height: 80svh;
         min-height: 640px;
         max-height: none
     }
-
     .gd-hero-content {
         top: 112px;
         width: calc(100% - 36px)

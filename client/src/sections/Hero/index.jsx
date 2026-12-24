@@ -25,7 +25,7 @@ const slides = [
     detail: "Wedding & Event Decoration",
     description:
       "Beautiful wedding decorations and stunning lighting designed to make your special moments unforgettable.",
-    image: "/images/home_lighting.jfif",
+    image: "/images/home_lighting.png",
     position: "center 52%",
     action: "wedding decor",
   },
@@ -61,7 +61,7 @@ const slides = [
     detail: "Custom decor, floral arrangements and event styling",
     description:
       "Beautiful floral arrangements and creative flower decorations that add elegance to every celebration.",
-    image: "/images/floral-decor.jpg",
+    image: "/images/floral-decor.png",
     position: "center 78%",
     action: "event decoration",
   },
