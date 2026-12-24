@@ -347,7 +347,7 @@
 
 .gd-service-card.is-active {
     flex-basis: clamp(190px, 19vw, 260px);
-    height: clamp(180px, 24vh, 220px);
+    height: clamp(180px, 21vh, 220px);
     opacity: 1;
     border-color: #f7e0a1e6;
     box-shadow: 0 16px 48px -18px #e2b85c7a
