@@ -105,8 +105,8 @@
 
 @media (max-width: 600px) {
   .whatsapp-float { right: 17px; bottom: 18px; width: 62px; height: 62px; }
-  .whatsapp-float__button { width: 54px; height: 54px; }
-  .whatsapp-float__button svg { width: 31px; height: 31px; }
+  .whatsapp-float__button { width: 45px; height: 45px; }
+  .whatsapp-float__button svg { width: 25px; height: 25px; }
   .whatsapp-float__label { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {

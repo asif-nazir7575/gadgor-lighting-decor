@@ -5,7 +5,7 @@ export const SITE = {
   phone: '+923420454364',
   displayPhone: '03420454364',
   email: 'gadgorlightingdecor@gmail.com',
-  address: 'Chak Number 126, Salarwala , Faisalabad, Pakistan (near Wahla Hospital)',
+  address: 'Chak No 126 RB Salarwala, Chak Jhumra Faisalabad (near Wahla Hospital)',
   mapQuery: 'Chak Number 126, Salarwala Station, Faisalabad, Pakistan',
   serviceRadius: 'Approximately 40 km around Salarwala, Faisalabad',
   instagram: 'https://www.instagram.com/',

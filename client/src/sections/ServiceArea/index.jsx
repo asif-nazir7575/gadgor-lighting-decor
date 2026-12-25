@@ -17,7 +17,7 @@ export default function ServiceArea() {
           </div>
 
           <p className="lead">
-            Based in Salarwala, serving Faisalabad and nearby communities for
+            Based in Chak No 126 RB Salarwala, serving Salarwala and nearby Villages for
             home and event lighting projects.
           </p>
         </div>
