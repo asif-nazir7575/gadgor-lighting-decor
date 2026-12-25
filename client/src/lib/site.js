@@ -12,4 +12,4 @@ export const SITE = {
   facebook: 'https://www.facebook.com/',
   tiktok: 'https://www.tiktok.com/'
 };
-export const waLink = (message='Salam Asim Bhai, Muja Event Ki Baat Krna Hai.') => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}`;
+export const waLink = (message='Salam Asim Bhai, Muja Lighting Ki Baat Krna Hai.') => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(message)}`;

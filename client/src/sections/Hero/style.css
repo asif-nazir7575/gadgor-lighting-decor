@@ -490,7 +490,8 @@
 
 @media(max-width:560px) {
     .gd-hero {
-        height: 80svh;
+        padding-top: 50px !important;
+        height: 75svh;
         min-height: 640px;
         max-height: none
     }
