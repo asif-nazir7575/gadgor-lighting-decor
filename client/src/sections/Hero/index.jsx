@@ -61,7 +61,7 @@ const slides = [
     detail: "Custom decor, floral arrangements and event styling",
     description:
       "Beautiful floral arrangements and creative flower decorations that add elegance to every celebration.",
-    image: "/images/floral-decor.png",
+    image: "/images/flower-stage.jfif",
     position: "center 78%",
     action: "event decoration",
   },
@@ -175,7 +175,7 @@ export default function Hero() {
             <span className="gd-meta-label">GADGOR</span>
             <span>{current.detail}</span>
             <i />
-            <span>Salarwala, Faisalabad</span>
+            <span>126 RB Salarwala</span>
           </div>
           <p>{current.description}</p>
           <div className="gd-hero-actions">

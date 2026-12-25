@@ -12,7 +12,7 @@ export default function ServiceArea() {
           <div>
             <span className="eyebrow">Where we work</span>
             <h2 className="section-title">
-              Local roots. A wider <em>glow.</em>
+              Our Service <em>Area</em>
             </h2>
           </div>
 

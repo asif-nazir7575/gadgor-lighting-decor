@@ -89,7 +89,7 @@ export default function Contact() {
         <form className="contact-form" onSubmit={submit}>
           <div className="form-title">
             <small>PROJECT ENQUIRY</small>
-            <h3>Request a consultation</h3>
+            <h3>Request an Event</h3>
           </div>
           <div className="form-grid">
             <label>
@@ -118,7 +118,6 @@ export default function Contact() {
               <select name="service" value={form.service} onChange={update}>
                 {[
                   "Wedding lighting & decor",
-                  "Home indoor/outdoor lighting",
                   "Sound system",
                   "Photography & videography",
                   "Floral arrangements",
@@ -136,7 +135,7 @@ export default function Contact() {
                 name="area"
                 value={form.area}
                 onChange={update}
-                placeholder="e.g. Faisalabad"
+                placeholder="e.g. Salarwala"
               />
             </label>
             <label>

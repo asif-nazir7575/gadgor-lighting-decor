@@ -20,7 +20,7 @@ export default function Footer() {
           <span>
             © {new Date().getFullYear()} {SITE.brand}. All rights reserved.
           </span>
-          <span>Salarwala · Faisalabad · Pakistan</span>
+          <span>Chak No 126RB · Salarwala · Chak Jhumra</span>
           <a href="#home">Back to top ↑</a>
         </div>
       </div>

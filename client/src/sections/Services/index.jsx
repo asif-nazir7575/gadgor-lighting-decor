@@ -7,37 +7,37 @@ const services = [
     "✧",
     "Wedding Lighting & Decor",
     "Beautiful entrances, stage backdrops, fairy-light ceilings and complete wedding atmosphere.",
-    "wedding.mp4",
+    "wedding-.jfif",
   ],
   [
     "⌂",
     "Indoor & Outdoor Home Lighting",
     "Chandeliers, pendants, warm LEDs, facade lighting and lighting plans for every room.",
-    "home-lighting.mp4",
+    "home_lighting.png",
   ],
   [
     "♫",
     "Sound System",
     "Sound setup for weddings, family functions and special events.",
-    "sound-system.mp4",
+    "sound-system.jpg",
   ],
   [
     "◎",
     "Photography & Videography",
     "Capture the moments, details and atmosphere of your event with photo and video coverage.",
-    "photography.mp4",
+    "photography.webp",
   ],
   [
     "✿",
     "Floral Arrangements",
     "Fresh-looking floral styling, arches, table details and decorative arrangements.",
-    "floral.mp4",
+    "flower-stage.jfif",
   ],
   [
     "❀",
     "Bridal Room Decoration",
     "Romantic bridal-room styling with floral details, soft lighting and personalised finishing touches.",
-    "bridal-room.mp4",
+    "room-decor.png",
   ],
 ];
 
@@ -48,7 +48,7 @@ export default function Services() {
 
         <div className="section-head">
           <div>
-            <span className="eyebrow">Our expertise</span>
+            <span className="eyebrow">Our Services</span>
             <h2 className="section-title">
               Details that make the <em>difference.</em>
             </h2>
@@ -61,24 +61,19 @@ export default function Services() {
         </div>
 
         <div className="service-grid">
-          {services.map(([icon, title, desc, video], i) => (
+          {services.map(([icon, title, desc, image], i) => (
             <article className="service-card" key={title}>
 
-              <video
-                className="service-video"
-                src={`/videos/services/${video}`}
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                aria-hidden="true"
+              <img
+                className="service-image"
+                src={`/images/${image}`}
+                alt={title}
+                loading="lazy"
               />
 
               <div className="service-overlay" />
 
               <div className="service-content">
-
                 <div className="service-top">
                   <span>{icon}</span>
                   <small>0{i + 1}</small>
@@ -97,8 +92,8 @@ export default function Services() {
                 >
                   Ask about this service <b>↗</b>
                 </a>
-
               </div>
+
             </article>
           ))}
         </div>

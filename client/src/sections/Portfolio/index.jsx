@@ -4,23 +4,38 @@ import { waLink } from "../../lib/site";
 const work = [
   {
     title: "A tunnel of warm light",
-    type: "Wedding & Events",
+    type: "Wedding Lighting",
     src: "/images/lighting-tunnel.jfif",
   },
   {
     title: "A glowing home exterior",
-    type: "Outdoor Lighting",
+    type: "Wedding Lighting",
     src: "/images/home_lighting.png",
   },
   {
     title: "Wedding atmosphere",
-    type: "Wedding & Events",
-    src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=85",
+    type: "Wedding Lighting",
+    src: "/images/wedding-.jfif",
   },
   {
     title: "Elegant event styling",
-    type: "Decor",
-    src: "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1100&q=85",
+    type: "Wedding Lighting",
+    src: "/images/event-styling.jpg",
+  },
+   {
+    title: "Stage Decoration",
+    type: "Floral Decoration",
+    src: "/images/flower-stage.jfif",
+  },
+   {
+    title: "Bridal Room Decor",
+    type: "Floral Decoration",
+    src: "/images/room-decor.png",
+  },
+  {
+    title: "Wedding Car Decor",
+    type: "Floral Decoration",
+    src: "/images/car-decor.jpg",
   },
 ];
 export default function Portfolio() {
@@ -34,11 +49,11 @@ export default function Portfolio() {
           <div>
             <span className="eyebrow">Selected work</span>
             <h2 className="section-title">
-              A little glimpse of our <em>world.</em>
+              Some Photos of our <em>Work</em>
             </h2>
           </div>
           <div className="portfolio-filters">
-            {["All", "Wedding & Events", "Outdoor Lighting", "Decor"].map(
+            {["All", "Wedding Lighting", "Floral Decoration"].map(
               (x) => (
                 <button
                   key={x}

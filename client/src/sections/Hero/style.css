@@ -491,12 +491,12 @@
 @media(max-width:560px) {
     .gd-hero {
         padding-top: 50px !important;
-        height: 75svh;
+        height: 70svh;
         min-height: 640px;
         max-height: none
     }
     .gd-hero-content {
-        top: 112px;
+        top: 90px;
         width: calc(100% - 36px)
     }
 
@@ -511,7 +511,7 @@
 
     .gd-hero-copy h1 {
         font-size: clamp(43px, 11.5vw, 62px);
-        margin: 18px 0 15px
+        margin: 15px 0 15px
     }
 
     .gd-hero-meta {
