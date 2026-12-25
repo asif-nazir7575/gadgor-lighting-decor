@@ -4,14 +4,14 @@ const owners = [
     name: "Asim Nazir",
     role: "Co-Owner · Client & Project Manager",
     image:
-      "public/images/asim.jpeg",
+      "/images/asim.jpeg",
     note: "Helping shape each project around the client’s ideas, space and occasion.",
   },
   {
     name: "Irfan Ahmed",
     role: "Creative & Event Operations",
     image:
-      "public/images/irfan.jpeg",
+      "/images/irfan.jpeg",
     note: "Focused on the finishing details that bring lighting and decor together.",
   },
 ];
