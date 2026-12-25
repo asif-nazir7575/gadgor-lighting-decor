@@ -80,8 +80,8 @@
   display: none;
   background: none;
   border: 1px solid var(--line);
-  width: 42px;
-  height: 42px;
+  width: 36px;
+  height: 36px;
   border-radius: 9px;
   cursor: pointer;
 }
@@ -139,7 +139,7 @@
 @media (max-width: 480px) {
   .nav-wrap {
     width: calc(100% - 32px);
-    height: 74px;
+    height: 60px;
   }
 
   .nav-links {
@@ -147,7 +147,7 @@
   }
 
   .brand-logo {
-    width: 72px;
-    height: 72px;
+    width: 120px;
+    height: 60px;
   }
 }
